@@ -1,0 +1,16 @@
+{
+    "name": "ShoelaceStudios.NodeTree",
+    "rootNamespace": "ShoelaceStudios.NodeTree",
+    "references": [
+        "GUID:b1f7bd1f5dd732b47a95ef00f989bbd4"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

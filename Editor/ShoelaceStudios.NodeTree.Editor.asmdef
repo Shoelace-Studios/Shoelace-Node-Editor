@@ -1,0 +1,16 @@
+{
+    "name": "ShoelaceStudios.NodeTree.Editor",
+    "rootNamespace": "ShoelaceStudios.NodeTree.Editor",
+    "references": [
+        "GUID:24e217bc7d5a18644976b079d7812a5e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

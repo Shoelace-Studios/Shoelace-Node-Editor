@@ -1,0 +1,15 @@
+{
+  "name": "ca.shoelacestudios.nodesystem",
+  "version": "0.1.0",
+  "displayName": "Shoelace Node Editor",
+  "description": "Shoelace Dev team system for creating custom node editors",
+  "unity": "2021.3",
+  "author": {
+    "name": "Shoelace Studios"
+  },
+  "contributors": [
+    {
+      "name": "Ryan Pierce"
+    }
+  ]
+}
